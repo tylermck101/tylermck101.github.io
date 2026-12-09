@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anti-Data Center Activism Coverage - Tyler McKenzie</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="site-name" href="index.html">Tyler McKenzie</a>
+      <nav>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="about.html">About</a>
+        <a href="cv.pdf" target="_blank">CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <p><a href="projects.html">← All projects</a></p>
+    <h1>Blind Spots in News Coverage of Anti-Data Center Activism</h1>
+    <p class="meta">Project lead · Network Science Institute, Northeastern University · 2025</p>
+
+    <!-- EDIT: keep this short -->
+    <p class="intro">I led a team of four to study how news covers local activism against data centers. We scraped 100,000 articles, built a relevance classifier, and found that only 3.3% addressed activism. Qualitative coding and grounded theory showed activists using situated knowledge to build counter-narratives against the dominant coverage.</p>
+
+    <div class="media-grid">
+
+      <!-- PAPER: click opens the PDF in a new tab.
+           Put the PDF at files/paper.pdf and a picture of its first page at images/paper-cover.png -->
+      <div class="tile">
+        <a class="frame" href="files/paper.pdf" target="_blank">
+          <div class="placeholder">First page of paper<br>images/paper-cover.png</div>
+          <!-- <img src="images/paper-cover.png" alt="First page of the short paper"> -->
+        </a>
+        <h3>Short paper</h3>
+        <p>Computation + Journalism Symposium, 2025. Click to read.</p>
+      </div>
+
+      <!-- POSTER: click opens it full screen. -->
+      <div class="tile">
+        <button class="frame wide" data-images="images/poster.jpg">
+          <img src="images/poster.jpg" alt="IC2S2 poster">
+        </button>
+        <h3>Poster</h3>
+        <p>IC2S2. Click to enlarge.</p>
+      </div>
+
+      <!-- SLIDES: export your slides as images (slide1.png, slide2.png, ...) into images/slides/
+           and list them all in data-images, in order. Click flips through them. -->
+      <div class="tile">
+        <button class="frame wide" data-images="images/slides/slide1.png, images/slides/slide2.png, images/slides/slide3.png">
+          <div class="placeholder">First slide<br>images/slides/slide1.png</div>
+          <!-- <img src="images/slides/slide1.png" alt="Title slide of the talk"> -->
+        </button>
+        <h3>Talk slides</h3>
+        <p>Oral presentation, Computation + Journalism Symposium, Miami, December 2025. Click to flip through.</p>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>© 2026 Tyler McKenzie</footer>
+  <script src="script.js"></script>
+</body>
+</html>
