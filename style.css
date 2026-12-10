@@ -196,7 +196,12 @@ figcaption {
   justify-content: center;
   padding: 10px;
 }
-.card .thumb img { padding: 0; display: block; }
+.card .thumb img {
+  padding: 6px;
+  display: block;
+  object-fit: contain;
+  background: #fff;
+}
 .card .body { flex: 1; min-width: 0; }
 .card h2 { margin: 0 0 6px; font-size: 1.3rem; }
 .card p { margin: 0 0 10px; }
