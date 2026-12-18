@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - Tyler McKenzie</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .cv-header { display:flex; justify-content:space-between; align-items:flex-start; gap:20px; flex-wrap:wrap; margin-bottom:30px; }
+    .cv-header h1 { margin:0 0 8px; font-size:2.3rem; }
+    .cv-contact { color:var(--muted); font-size:.95rem; }
+    .cv-section { margin:30px 0; }
+    .cv-section h2 { font-size:1.35rem; text-transform:uppercase; letter-spacing:.04em; border-bottom:1px solid var(--line); padding-bottom:7px; margin:0 0 16px; }
+    .cv-entry { margin:0 0 18px; }
+    .cv-entry-head { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+    .cv-entry h3 { margin:0; font-family:inherit; color:var(--ink); font-size:1.04rem; }
+    .cv-meta { color:var(--muted); font-size:.94rem; }
+    .cv-entry p { margin:4px 0; }
+    .cv-entry ul { margin:7px 0 0; padding-left:22px; }
+    .cv-entry li { margin:3px 0; }
+    .cv-actions { margin-top:12px; }
+    @media print {
+      header, footer, .cv-actions { display:none !important; }
+      body { background:#fff; font-size:10pt; }
+      main { max-width:none; padding:0; }
+      .cv-section { break-inside:avoid; margin:20px 0; }
+      a { color:inherit; text-decoration:none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="site-name" href="index.html">Tyler McKenzie</a>
+      <nav>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="cv.html" class="active">CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="cv-header">
+      <div>
+        <h1>Tyler McKenzie</h1>
+        <div class="cv-contact">
+          <a href="mailto:t.mckenzie@northeastern.edu">t.mckenzie@northeastern.edu</a>
+          &nbsp;|&nbsp; 585-919-9331
+          &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/tyler-reese-mckenzie-/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="cv-actions"><button class="button" onclick="window.print()">Print / Save as PDF</button></div>
+    </div>
+
+    <section class="cv-section">
+      <h2>Education</h2>
+      <div class="cv-entry">
+        <div class="cv-entry-head"><h3>Northeastern University, Khoury College of Computer Science</h3><span class="cv-meta">May 2026</span></div>
+        <p>B.S. in Computer Science and Sociology, Honors College</p>
+        <p><strong>Coursework:</strong> Artificial Intelligence, Algorithms and Data Structures, Database Design, Machine Learning, Statistics, Environment and Society, Anthropology of Race, Political and Social Philosophy</p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Publications &amp; Speaking Engagements</h2>
+      <div class="cv-entry">
+        <p>Kunjar, S., Haswega, Smith A., McKenzie, T., et al. (2025). “Computational Frame Analysis Revisited: On LLMs for Studying News Coverage.” <em>arXiv preprint</em>, arXiv:2511.17746.</p>
+      </div>
+      <div class="cv-entry">
+        <p>Trujillo, M. Z., Perhala, A., Zou, E., McKenzie, T., et al. (2026). “Police Behavior Patterns Through Radio Analysis.” <em>arXiv preprint</em>, arXiv:2611.10322.</p>
+      </div>
+      <div class="cv-entry">
+        <p>McKenzie, T. (2025, December). “Analyzing Journalistic Reporting Reveals Blind Spots in Coverage of Energy Infrastructure Activism.” Oral presentation &amp; short paper, Computation + Journalism Symposium, Miami, FL.</p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Experience</h2>
+      <div class="cv-entry">
+        <div class="cv-entry-head"><h3>Pre-Doctoral Fellow / Community Research Assistant Co-op</h3><span class="cv-meta">Sep 2026–Present / Aug 2025–Dec 2025</span></div>
+        <p class="cv-meta">The Network Science Institute, MIT &amp; Georgia Tech</p>
+        <ul>
+          <li>Built a participatory community data library for underserved communities for a youth based public health initiative.</li>
+          <li>Created a data codebook, search protocol, and accessible library in Excel, used by community partners, city officials, and other team members.</li>
+          <li>Collaboratively designed 6 data literacy workshops for youth across 4 sites, using community input to develop specific data visualizations.</li>
+          <li>Presented data visualizations/reports in weekly meetings with community leaders, school administrators, and local governments in order to effectively incorporate community feedback into workshop and data design.</li>
+          <li>Built a reusable Python text-processing pipeline using NLP (PMI) to extract key themes from news articles and municipal documents.</li>
+          <li>Creating a comparison between the data collection process in Boston vs Atlanta, to uncover structural differences between the data access in both places.</li>
+        </ul>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-entry-head"><h3>Machine Learning Engineering Co-op</h3><span class="cv-meta">Jan 2025–Aug 2025</span></div>
+        <p class="cv-meta">The Network Science Institute</p>
+        <ul>
+          <li>Led a research project with a team of 4 PhD students and RAs studying news coverage of anti-data center activism, overseeing research design through reporting.</li>
+          <li>Engineered an ETL pipeline, webscraping 100,000+ news articles about data centers, and then cleaning and structuring the data set for NLP analysis.</li>
+          <li>Built a recall-prioritized relevance classifier, comparing keyword counting, Naïve Bayes, and logistic regression; found only ~3% of coverage addressed activism.</li>
+          <li>Contributed findings demonstrating significant gaps in journalistic coverage of anti-data center activism.</li>
+          <li>Trained and mentored a junior team member in qualitative coding, applying framing analysis to contextualize relevance classification findings.</li>
+          <li>Applied grounded theory with situated knowledge as a lens, finding activists at disconnected sites raised shared environmental-justice concerns that countered dominant media narratives.</li>
+          <li>Presented findings to researchers, journalists, and community members at the Computation and Journalism Symposium.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Community Work</h2>
+      <div class="cv-entry">
+        <div class="cv-entry-head"><h3>Peer Mentor and Outreach Coordinator</h3><span class="cv-meta">Jan 2021–Dec 2023</span></div>
+        <p class="cv-meta">DREAM Orchard Gardens</p>
+        <ul>
+          <li>Served as programming chair, collaboratively planning and organizing resources for biweekly educational programs for youth ages 9–16.</li>
+          <li>As community outreach chair, held monthly meetings with community leaders to serve as an open line of communication and to collaborate on community events.</li>
+          <li>Sustained long-term mentoring relationships with youth, and positive relationships with parents and community members over 3 years.</li>
+        </ul>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-entry-head"><h3>Founding Member</h3><span class="cv-meta">Nov 2025–Present</span></div>
+        <p class="cv-meta">Boston Luddite Club</p>
+        <ul>
+          <li>Helped organize bi-weekly meetings, creating a phone free space and community.</li>
+          <li>Organized phone free events with outside organizations, including Northeastern's Black Student Union and End Overdose, to recruit members with diverse perspectives.</li>
+          <li>Recently interviewed by WBZ (CBS Boston).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Projects</h2>
+      <div class="cv-entry">
+        <div class="cv-entry-head"><h3>Framing Analysis of Mpox Coverage</h3><span class="cv-meta">Jan–May 2025</span></div>
+        <p>Evaluated and compared discriminative models (Naïve Bayes, BERT, DeBERTa) and generative LLMs (LLaMA, GPT, Claude) for news frame classification across 3,314 articles.</p>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-entry-head"><h3>Police Radio Project</h3><span class="cv-meta">Jan–Sep 2026</span></div>
+        <p>Queried a SQL database of millions of police radio transcripts to support NLP topic modeling.</p>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-entry-head"><h3>Urban Change Prediction System</h3><span class="cv-meta">May 2025</span></div>
+        <ul>
+          <li>Merged and multiple large datasets from NYC Open Data, across inconsistent geographic boundaries (zip codes, boroughs, census tracts) to create a standardized data set.</li>
+          <li>Built and compared multiple ML models (CNN, Random Forest, Gradient Boosting) to predict gentrifying neighborhoods.</li>
+          <li>Modeled income change trends with time-series analysis to explain socioeconomic shifts in order to contextualize our findings.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Skills</h2>
+      <p><strong>Computational:</strong> Python, R, SQL, PyTorch, scikit-learn, web scraping, ETL pipelines</p>
+      <p><strong>NLP &amp; ML:</strong> text classification, topic modeling (BERTopic), transformer and LLM evaluation (BERT, DeBERTa, LLaMA)</p>
+      <p><strong>Research methods:</strong> participatory research, qualitative coding, grounded theory, framing analysis, data visualization</p>
+    </section>
+  </main>
+  <footer>© 2026 Tyler McKenzie</footer>
+</body>
+</html>
